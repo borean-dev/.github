@@ -14,11 +14,14 @@ Explore the full directory at **[borean.dev](https://borean.dev)**.
 | **[feedgate](https://github.com/borean-dev/feedgate)** | Validate supplier CSV feeds against contracts & quarantine bad rows | CLI · GitHub Action | [feedgate.borean.dev](https://feedgate.borean.dev) |
 | **[retrylens](https://github.com/borean-dev/retrylens)** | Rank flaky tests, P95 regressions & wasted CI spend from JUnit XML | CLI · GitHub Action | [retrylens.borean.dev](https://retrylens.borean.dev) |
 | **[licguard](https://github.com/borean-dev/licguard)** | Enforce SPDX license policies & export CycloneDX 1.5 / SPDX 2.3 SBOMs | CLI · MCP · GitHub Action | [licguard.borean.dev](https://licguard.borean.dev) |
+| **[ddlwatch](https://github.com/borean-dev/ddlwatch)** | Catch table-locking PostgreSQL migrations in CI with safe rewrites | CLI · MCP · GitHub Action | [ddlwatch.borean.dev](https://ddlwatch.borean.dev) |
+| **[planbrake](https://github.com/borean-dev/planbrake)** | Gate destructive Terraform & OpenTofu plan changes with zero secret leaks | CLI · MCP · GitHub Action | [planbrake.borean.dev](https://planbrake.borean.dev) |
+| **[specdiff](https://github.com/borean-dev/specdiff)** | Diff OpenAPI 3.0 & 3.1 contracts in CI and emit changelogs & SARIF | CLI · MCP · GitHub Action | [specdiff.borean.dev](https://specdiff.borean.dev) |
 
-## All Live Web Tools on `borean.dev`
+## All 20 Live Web Tools on `borean.dev`
 
-- **Finance & Accounting:** [PayoutMatch](https://payoutmatch.borean.dev) · [InvoiceLint](https://invoicelint.borean.dev) · [MonthSpread](https://monthspread.borean.dev) · [SplitDue](https://splitdue.borean.dev)
-- **Engineering, CI & Data:** [MCP Contract CI](https://mcpcontract.borean.dev) · [FeedGate](https://feedgate.borean.dev) · [RetryLens](https://retrylens.borean.dev) · [LicGuard](https://licguard.borean.dev)
-- **Receiving & Trade Estimating:** [DockRows](https://dockrows.borean.dev) · [SignQuote](https://signquote.borean.dev) · [PostTally](https://posttally.borean.dev) · [SlabCalc](https://slabcalc.borean.dev)
+- **Finance & Accounting:** [PayoutMatch](https://payoutmatch.borean.dev) · [InvoiceLint](https://invoicelint.borean.dev) · [MonthSpread](https://monthspread.borean.dev) · [SplitDue](https://splitdue.borean.dev) · [LandedCost](https://landed.borean.dev) · [TriMatch](https://trimatch.borean.dev)
+- **Engineering, CI & Data:** [MCP Contract CI](https://mcpcontract.borean.dev) · [FeedGate](https://feedgate.borean.dev) · [RetryLens](https://retrylens.borean.dev) · [LicGuard](https://licguard.borean.dev) · [DDLWatch](https://ddlwatch.borean.dev) · [PlanBrake](https://planbrake.borean.dev) · [SpecDiff](https://specdiff.borean.dev)
+- **Receiving & Trade Estimating:** [DockRows](https://dockrows.borean.dev) · [SignQuote](https://signquote.borean.dev) · [PostTally](https://posttally.borean.dev) · [SlabCalc](https://slabcalc.borean.dev) · [PanelCut](https://panelcut.borean.dev) · [InkQuote](https://inkquote.borean.dev) · [RoofBOM](https://roofbom.borean.dev)
 
 Contact: `support@borean.dev`
