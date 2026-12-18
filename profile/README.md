@@ -25,3 +25,7 @@ Explore the full directory at **[borean.dev](https://borean.dev)**.
 - **Receiving & Trade Estimating:** [DockRows](https://dockrows.borean.dev) · [SignQuote](https://signquote.borean.dev) · [PostTally](https://posttally.borean.dev) · [SlabCalc](https://slabcalc.borean.dev) · [PanelCut](https://panelcut.borean.dev) · [InkQuote](https://inkquote.borean.dev) · [RoofBOM](https://roofbom.borean.dev)
 
 Contact: `support@borean.dev`
+| **[ProtoDiff](https://github.com/borean-dev/protodiff)** | Catch wire-breaking Protobuf and gRPC schema changes in CI with SARIF, GitHub annotations, and MCP. | CLI · GitHub Action · MCP | [protodiff.borean.dev](https://protodiff.borean.dev) |
+| **[EnvGuard](https://github.com/borean-dev/envguard)** | Validate .env, Docker Compose, and Kubernetes contracts in CI without ever logging secret values. | CLI · GitHub Action · MCP | [envguard.borean.dev](https://envguard.borean.dev) |
+| **[CronLint](https://github.com/borean-dev/cronlint)** | Catch DST traps, impossible cron dates, and schedule overlap storms across cron, K8s, and systemd. | CLI · GitHub Action · MCP | [cronlint.borean.dev](https://cronlint.borean.dev) |
+| **[KubeGate](https://github.com/borean-dev/kubegate)** | Block privileged Kubernetes pods, root Dockerfiles, missing probes, and RBAC hazards in CI. | CLI · GitHub Action · MCP | [kubegate.borean.dev](https://kubegate.borean.dev) |
